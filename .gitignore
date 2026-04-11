@@ -1,5 +1,6 @@
 env/
 __pycache__/
 *.pyc
-.env
 .DS_Store
+config.bat
+node_modules
